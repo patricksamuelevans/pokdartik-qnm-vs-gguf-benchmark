@@ -1,0 +1,99 @@
+{
+  "generated": "2026-12-23",
+  "machines": {
+    "laptop": {
+      "ram_read_gb_s": {
+        "1": 27.2,
+        "2": 36.0,
+        "4": 37.1
+      },
+      "sessions": [
+        {
+          "threads": 1,
+          "clean_blocks": 2,
+          "foreign_pct_mean": 5.5,
+          "tok_s": {
+            "QNM_16bit_softmax": 7.51,
+            "GGUF_F16": 10.2,
+            "GGUF_BF16": 9.43
+          },
+          "gguf_file_gb": 2.007
+        },
+        {
+          "threads": 2,
+          "clean_blocks": 2,
+          "foreign_pct_mean": 7.1,
+          "tok_s": {
+            "QNM_16bit_softmax": 12.17,
+            "GGUF_F16": 14.46,
+            "GGUF_BF16": 13.5
+          },
+          "gguf_file_gb": 2.007
+        },
+        {
+          "threads": 4,
+          "clean_blocks": 6,
+          "foreign_pct_mean": 29.2,
+          "tok_s": {
+            "QNM_16bit_softmax": 14.47,
+            "GGUF_F16": 12.81,
+            "GGUF_BF16": 15.19
+          },
+          "gguf_file_gb": 2.007
+        },
+        {
+          "threads": 4,
+          "clean_blocks": 6,
+          "foreign_pct_mean": 9.8,
+          "tok_s": {
+            "QNM_16bit_softmax": 17.07,
+            "GGUF_F16": 15.35,
+            "GGUF_BF16": 14.93
+          },
+          "gguf_file_gb": 2.007
+        }
+      ]
+    },
+    "x86b": {
+      "ram_read_gb_s": {
+        "1": 19.5,
+        "2": 28.8
+      },
+      "sessions": [
+        {
+          "threads": 1,
+          "clean_blocks": 2,
+          "foreign_pct_mean": 0.1,
+          "tok_s": {
+            "QNM_16bit_softmax": 7.06,
+            "GGUF_F16": 7.13,
+            "GGUF_BF16": 6.25
+          },
+          "gguf_file_gb": 2.007
+        },
+        {
+          "threads": 2,
+          "clean_blocks": 6,
+          "foreign_pct_mean": 0.4,
+          "tok_s": {
+            "QNM_16bit_softmax": 12.01,
+            "GGUF_F16": 11.18,
+            "GGUF_BF16": 10.91
+          },
+          "gguf_file_gb": 2.007
+        },
+        {
+          "threads": 2,
+          "clean_blocks": 6,
+          "foreign_pct_mean": 0.2,
+          "tok_s": {
+            "QNM_16bit_softmax": 12.13,
+            "GGUF_F16": 11.35,
+            "GGUF_BF16": 11.16
+          },
+          "gguf_file_gb": 2.007
+        }
+      ]
+    }
+  }
+}

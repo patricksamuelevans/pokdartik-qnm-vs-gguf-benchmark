@@ -1,0 +1,29 @@
+{
+  "generated": "2026-12-23",
+  "script": "chat_runtime_int16_split4.py",
+  "attention": "softmax",
+  "clean_blocks": 6,
+  "all_blocks": 6,
+  "speed": {
+    "QNM_16bit_softmax": {
+      "mean_tok_s": 12.05,
+      "gguf_over_qnm": 0.937
+    },
+    "QNM_16bit_new_avx2": {
+      "mean_tok_s": 10.07,
+      "gguf_over_qnm": 1.126
+    },
+    "QNM_16bit_new_int4": {
+      "mean_tok_s": 11.99,
+      "gguf_over_qnm": 0.944
+    },
+    "QNM_16bit_new_bf16": {
+      "mean_tok_s": 8.08,
+      "gguf_over_qnm": 1.403
+    },
+    "GGUF_F16": {
+      "mean_tok_s": 11.33,
+      "gguf_over_qnm": 1.0
+    }
+  }
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+
+# Sampel WikiText-2, dibuat ulang oleh scripts/fetch_wikitext2_sample.py
+data/wikitext2_test_sample.txt
+
+# Log dan bobot model
+*.log
+*.gguf
+*.safetensors
+*.qnm

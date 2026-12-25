@@ -1,0 +1,46 @@
+{
+  "generated": "2026-12-23",
+  "script": "chat_runtime_int16_split4.py",
+  "attention": "softmax",
+  "clean_blocks": 3,
+  "all_blocks": 29,
+  "speed": {
+    "QNM_16bit_softmax": {
+      "mean_tok_s": 16.5,
+      "gguf_over_qnm": 0.805
+    },
+    "QNM_16bit_new_avx2": {
+      "mean_tok_s": 10.97,
+      "gguf_over_qnm": 1.237
+    },
+    "QNM_16bit_new_int4": {
+      "mean_tok_s": 15.75,
+      "gguf_over_qnm": 0.817
+    },
+    "QNM_16bit_new_bf16": {
+      "mean_tok_s": 10.95,
+      "gguf_over_qnm": 1.211
+    },
+    "GGUF_F16": {
+      "mean_tok_s": 13.33,
+      "gguf_over_qnm": 1.0
+    }
+  },
+  "quality": {
+    "avx2": {
+      "ppl": 49.9093,
+      "same_next_word_pct": 99.9,
+      "wiki_tokens": 8192
+    },
+    "int4": {
+      "ppl": 61.49,
+      "same_next_word_pct": 70.03,
+      "wiki_tokens": 8192
+    },
+    "vnni-int8": {
+      "ppl": 51.0242,
+      "same_next_word_pct": 86.51,
+      "wiki_tokens": 8192
+    }
+  }
+}

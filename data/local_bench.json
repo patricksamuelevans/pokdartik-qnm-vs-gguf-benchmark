@@ -1,0 +1,389 @@
+{
+ "generated": "2026-12-23",
+ "models": {
+  "gemma270m__REF": {
+   "accuracy": {
+    "hellaswag": 39.6
+   },
+   "accuracy_mean": 39.6,
+   "ppl": 99.46,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 100.0,
+   "same_answer_pct": 100.0
+  },
+  "gemma270m__QNM_4bit_softmax": {
+   "accuracy": {
+    "hellaswag": 35.6
+   },
+   "accuracy_mean": 35.6,
+   "ppl": 143.028,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 62.79,
+   "same_answer_pct": 78.6
+  },
+  "gemma270m__GGUF_Q4_0_mirror": {
+   "accuracy": {
+    "hellaswag": 36.8
+   },
+   "accuracy_mean": 36.8,
+   "ppl": 120.6418,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 68.29,
+   "same_answer_pct": 83.0
+  },
+  "gemma270m__QNM_4bit_2m_softmax": {
+   "accuracy": {
+    "hellaswag": 37.6
+   },
+   "accuracy_mean": 37.6,
+   "ppl": 109.4555,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 75.4,
+   "same_answer_pct": 86.6
+  },
+  "gemma270m__GGUF_Q4_0_mirror_2m": {
+   "accuracy": {
+    "hellaswag": 39.0
+   },
+   "accuracy_mean": 39.0,
+   "ppl": 108.0272,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 79.59,
+   "same_answer_pct": 87.6
+  },
+  "gemma1b__REF": {
+   "accuracy": {
+    "hellaswag": 60.2
+   },
+   "accuracy_mean": 60.2,
+   "ppl": 49.9195,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 100.0,
+   "same_answer_pct": 100.0
+  },
+  "gemma1b__GGUF_BF16": {
+   "accuracy": {
+    "hellaswag": 60.2
+   },
+   "accuracy_mean": 60.2,
+   "ppl": 49.9179,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 99.58,
+   "same_answer_pct": 100.0
+  },
+  "gemma1b__QNM_4bit_softmax": {
+   "accuracy": {
+    "hellaswag": 56.2
+   },
+   "accuracy_mean": 56.2,
+   "ppl": 60.4266,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 72.95,
+   "same_answer_pct": 83.4
+  },
+  "gemma1b__GGUF_Q4_0_mirror": {
+   "accuracy": {
+    "hellaswag": 56.2
+   },
+   "accuracy_mean": 56.2,
+   "ppl": 58.8292,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 77.95,
+   "same_answer_pct": 85.6
+  },
+  "gemma1b__QNM_16bit": {
+   "accuracy": {
+    "hellaswag": 55.8
+   },
+   "accuracy_mean": 55.8,
+   "ppl": 60.3967,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 69.46,
+   "same_answer_pct": 83.0
+  },
+  "gemma1b__QNM_16bit_softmax": {
+   "accuracy": {
+    "hellaswag": 55.8
+   },
+   "accuracy_mean": 55.8,
+   "ppl": 60.3851,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 70.46,
+   "same_answer_pct": 82.2
+  },
+  "gemma1b__QNM_16bit_bf16": {
+   "accuracy": {
+    "hellaswag": 59.4
+   },
+   "accuracy_mean": 59.4,
+   "ppl": 49.1381,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 91.93,
+   "same_answer_pct": 97.2
+  },
+  "gemma1b__REF_QNM_runtime": {
+   "accuracy": {
+    "hellaswag": 59.4
+   },
+   "accuracy_mean": 59.4,
+   "ppl": 49.9001,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 98.44,
+   "same_answer_pct": 98.8
+  },
+  "lfm3__REF": {
+   "accuracy": {
+    "hellaswag": 61.8
+   },
+   "accuracy_mean": 61.8,
+   "ppl": 24.9408,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 100.0,
+   "same_answer_pct": 100.0
+  },
+  "lfm3__QNM_q4m": {
+   "accuracy": {
+    "hellaswag": 59.4
+   },
+   "accuracy_mean": 59.4,
+   "ppl": 28.9554,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 77.8,
+   "same_answer_pct": 89.0
+  },
+  "lfm3__GGUF_Q4_0_matched": {
+   "accuracy": {
+    "hellaswag": 60.0
+   },
+   "accuracy_mean": 60.0,
+   "ppl": 27.3664,
+   "wiki_tokens": 8192,
+   "same_next_word_pct": 80.75,
+   "same_answer_pct": 89.4
+  }
+ },
+ "pairs": [
+  {
+   "label": "LFM3-1.7B 4-bit",
+   "qnm": "lfm3__QNM_q4m",
+   "gguf": "lfm3__GGUF_Q4_0_matched",
+   "reference": "lfm3__REF",
+   "accuracy_points": {
+    "gguf_minus_qnm": 0.6,
+    "ci95": [
+     -1.0,
+     2.4
+    ],
+    "better": "unclear"
+   },
+   "ppl_pct": {
+    "gguf_minus_qnm": 5.81,
+    "ci95": [
+     4.83,
+     6.74
+    ],
+    "better": "gguf"
+   },
+   "same_next_word_points": {
+    "gguf_minus_qnm": 2.95,
+    "ci95": [
+     2.26,
+     3.48
+    ],
+    "better": "gguf"
+   },
+   "accuracy_by_task": {
+    "hellaswag": 0.6
+   }
+  },
+  {
+   "label": "Gemma-270M 4-bit",
+   "qnm": "gemma270m__QNM_4bit_softmax",
+   "gguf": "gemma270m__GGUF_Q4_0_mirror",
+   "reference": "gemma270m__REF",
+   "accuracy_points": {
+    "gguf_minus_qnm": 1.2,
+    "ci95": [
+     -1.0,
+     3.6
+    ],
+    "better": "unclear"
+   },
+   "ppl_pct": {
+    "gguf_minus_qnm": 18.56,
+    "ci95": [
+     14.74,
+     22.68
+    ],
+    "better": "gguf"
+   },
+   "same_next_word_points": {
+    "gguf_minus_qnm": 5.49,
+    "ci95": [
+     4.5,
+     6.46
+    ],
+    "better": "gguf"
+   },
+   "accuracy_by_task": {
+    "hellaswag": 1.2
+   }
+  },
+  {
+   "label": "Gemma-270M 4-bit-2m",
+   "qnm": "gemma270m__QNM_4bit_2m_softmax",
+   "gguf": "gemma270m__GGUF_Q4_0_mirror_2m",
+   "reference": "gemma270m__REF",
+   "accuracy_points": {
+    "gguf_minus_qnm": 1.4,
+    "ci95": [
+     -0.6,
+     3.4
+    ],
+    "better": "unclear"
+   },
+   "ppl_pct": {
+    "gguf_minus_qnm": 1.32,
+    "ci95": [
+     -0.14,
+     2.74
+    ],
+    "better": "unclear"
+   },
+   "same_next_word_points": {
+    "gguf_minus_qnm": 4.19,
+    "ci95": [
+     3.63,
+     4.8
+    ],
+    "better": "gguf"
+   },
+   "accuracy_by_task": {
+    "hellaswag": 1.4
+   }
+  },
+  {
+   "label": "Gemma-1B 4-bit",
+   "qnm": "gemma1b__QNM_4bit_softmax",
+   "gguf": "gemma1b__GGUF_Q4_0_mirror",
+   "reference": "gemma1b__REF",
+   "accuracy_points": {
+    "gguf_minus_qnm": 0.0,
+    "ci95": [
+     -2.6,
+     2.6
+    ],
+    "better": "unclear"
+   },
+   "ppl_pct": {
+    "gguf_minus_qnm": 2.72,
+    "ci95": [
+     -0.1,
+     5.64
+    ],
+    "better": "unclear"
+   },
+   "same_next_word_points": {
+    "gguf_minus_qnm": 5.0,
+    "ci95": [
+     3.88,
+     6.18
+    ],
+    "better": "gguf"
+   },
+   "same_next_word_points_ref_in_qnm_runtime": {
+    "gguf_minus_qnm": 5.07,
+    "ci95": [
+     3.85,
+     6.31
+    ]
+   },
+   "accuracy_by_task": {
+    "hellaswag": 0.0
+   }
+  },
+  {
+   "label": "Gemma-1B file 16-bit",
+   "qnm": "gemma1b__QNM_16bit_softmax",
+   "gguf": "gemma1b__GGUF_BF16",
+   "reference": "gemma1b__REF",
+   "accuracy_points": {
+    "gguf_minus_qnm": 4.4,
+    "ci95": [
+     1.0,
+     7.6
+    ],
+    "better": "gguf"
+   },
+   "ppl_pct": {
+    "gguf_minus_qnm": 20.97,
+    "ci95": [
+     17.3,
+     25.26
+    ],
+    "better": "gguf"
+   },
+   "same_next_word_points": {
+    "gguf_minus_qnm": 29.13,
+    "ci95": [
+     27.73,
+     30.55
+    ],
+    "better": "gguf"
+   },
+   "same_next_word_points_ref_in_qnm_runtime": {
+    "gguf_minus_qnm": 27.83,
+    "ci95": [
+     26.61,
+     29.08
+    ]
+   },
+   "accuracy_by_task": {
+    "hellaswag": 4.4
+   }
+  }
+ ],
+ "questions": {
+  "hellaswag": 500
+ },
+ "overall": {
+  "all_pairs": {
+   "pairs": 5,
+   "accuracy_points": {
+    "gguf_minus_qnm": 1.52,
+    "ci95": [
+     0.36,
+     2.68
+    ],
+    "better": "gguf"
+   },
+   "ppl_pct": {
+    "gguf_minus_qnm": 9.57,
+    "ci95": [
+     8.48,
+     10.64
+    ],
+    "better": "gguf"
+   }
+  },
+  "four_bit_pairs": {
+   "pairs": 4,
+   "accuracy_points": {
+    "gguf_minus_qnm": 0.8,
+    "ci95": [
+     -0.3,
+     1.95
+    ],
+    "better": "unclear"
+   },
+   "ppl_pct": {
+    "gguf_minus_qnm": 6.89,
+    "ci95": [
+     5.4,
+     8.32
+    ],
+    "better": "gguf"
+   }
+  }
+ }
+}
